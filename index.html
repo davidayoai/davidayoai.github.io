@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude Code Plan Cost Checklist - Davidayo</title>
+<meta name="description" content="A practical checklist for deciding whether a Claude Code subscription fits your real coding workload, plus a simple annual cost estimator.">
+<style>body{font-family:system-ui,sans-serif;max-width:780px;margin:40px auto;padding:0 20px;line-height:1.65;color:#17202a}h1{line-height:1.15}a{color:#9a4b00}label,input{display:block;margin:12px 0}input{padding:10px;font-size:16px}output{font-weight:700}.note{background:#fff4e8;padding:16px;border-radius:12px}</style></head>
+<body>
+<h1>Claude Code Plan Cost Checklist</h1>
+<p>Choosing an AI coding subscription is not really about the headline monthly price. It is about how often you hit limits in the middle of real work, how much context your projects need, and whether a more expensive tier actually removes a bottleneck you have already felt.</p>
+<h2>Run this check before you upgrade</h2>
+<ul>
+<li><strong>Track interruptions for one week.</strong> Note every time a limit stops a task, not just every time you use the tool.</li>
+<li><strong>Separate exploration from production.</strong> Short questions rarely justify a higher tier; long refactors and multi-file changes might.</li>
+<li><strong>Price the whole year.</strong> A plan that looks small monthly can become a meaningful software budget across a team.</li>
+<li><strong>Keep a fallback.</strong> A second model, a local workflow, or a clear task queue makes a cheaper plan much easier to live with.</li>
+</ul>
+<h2>Simple annual cost estimator</h2>
+<label>Monthly price in USD <input id="price" type="number" min="0" step="1" value="20"></label>
+<label>Number of seats <input id="seats" type="number" min="1" step="1" value="1"></label>
+<p>Estimated annual cost: <output id="total">$240</output></p>
+<script>const p=document.getElementById('price'),s=document.getElementById('seats'),o=document.getElementById('total');function u(){o.textContent='$'+((Number(p.value)||0)*(Number(s.value)||0)*12).toLocaleString()}p.addEventListener('input',u);s.addEventListener('input',u);u();</script>
+<p class="note">For a fuller breakdown of the tiers and who each one suits, read <a href="https://www.davidayo.com/blog/claude-code-pricing-2026/">Claude Code pricing in 2026: is the $20 Pro plan enough?</a></p>
+<p>More practical notes on AI coding tools, web development, and building software products are published on the <a href="https://www.davidayo.com/blog/">Davidayo blog</a>. Davidayo is a software development studio building web and mobile apps - learn more at <a href="https://www.davidayo.com/">davidayo.com</a>.</p>
+</body></html>
